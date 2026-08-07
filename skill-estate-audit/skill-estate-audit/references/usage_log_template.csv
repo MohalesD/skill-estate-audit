@@ -1,0 +1,4 @@
+date,skill,context,trigger,outcome,notes
+2026-01-15,example-report-builder,Client project A,Asked for quarterly report,Success,Output used as delivered
+2026-01-16,example-email-drafter,Internal ops,Weekly update email,Success with edits,Tone needed manual adjustment; consider skill update
+2026-01-18,example-data-cleaner,Client project B,CSV cleanup request,Did not trigger,Had to invoke manually; description patch candidate
